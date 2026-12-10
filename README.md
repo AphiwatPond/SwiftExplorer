@@ -39,6 +39,14 @@
 
 ---
 
+## 🖼️ ตัวอย่างหน้าตาโปรแกรม (Dual-Pane & Multi-Tab)
+
+<div align="center">
+  <img src="assets/dual-pane-showcase.png" alt="SwiftExplorer — Dual-Pane, Multi-Tab & Drag-and-Drop Workflow" width="100%" />
+</div>
+
+---
+
 ## ✨ จุดเด่นหลัก
 
 - **🔄 อัปเดตอัตโนมัติแบบ 1-Click ไร้หน้าต่าง Uninstall (ใหม่ใน v0.5.1!):**
