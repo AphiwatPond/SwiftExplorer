@@ -10,7 +10,7 @@
 
 ไปที่หน้า **[Releases ล่าสุด (Latest Release)](https://github.com/pangpond062331-ai/SwiftExplorer/releases/latest)** และเลือกโหลดได้ 2 แบบ:
 
-1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.1.0_x64-setup.exe`
+1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.2.0_x64-setup.exe`
    - ติดตั้งอัตโนมัติ สร้างทางลัด Start Menu / Desktop และติดตั้ง WebView2 ให้อัตโนมัติสำหรับเครื่อง Windows 10 ที่ยังไม่มี
 2. **แบบพกพา (Portable):** `SwiftExplorer-Portable-x64.exe`
    - ไม่ต้องติดตั้ง ดับเบิลคลิกเปิดใช้งานได้ทันที (ขนาดประมาณ 5 MB)
@@ -30,6 +30,14 @@
 - **🖥️ เชื่อมต่อไฟล์เครื่องของผู้ใช้แต่ละคนอัตโนมัติ 100%:**
   - ตรวจจับไดรฟ์ทั้งหมด (`C:`, `D:`, USB, Network Drive) และโฟลเดอร์ Quick Access (`Desktop`, `Downloads`, `Documents`, `Pictures`, `Music`, `Videos`, `Home`) ของแต่ละเครื่องโดยอัตโนมัติ
   - ทำงานแบบ **Offline 100%** ไม่มีส่งข้อมูลไฟล์ออกนอกเครื่อง
+- **🔌 เชื่อมต่อกับ Windows & แอปภายนอกอัตโนมัติ (ใหม่ใน v0.2.0!):**
+  - **System Clipboard (`CF_HDROP`)**: กด `Ctrl+C` / `Ctrl+X` / `Ctrl+V` ก๊อปและวางไฟล์ข้ามไปมาระหว่าง SwiftExplorer กับ LINE, Discord, Chrome, Photoshop, หน้าจอ Desktop และ Windows Explorer ได้ทันที
+  - **Real-Time Auto-Refresh**: โหลดหรือแก้ไขไฟล์จากแอปอื่น หน้าต่างอัปเดตให้เองอัตโนมัติทันที (ใช้ `ReadDirectoryChangesW` กิน CPU 0% ตอนว่าง)
+  - **Auto External App Menu**: ดึงเมนู **Open with ▸** และเมนูแอปที่ติดตั้งในเครื่องจาก Windows Registry อัตโนมัติพร้อมไอคอนจริง (เช่น Word, VS Code, Git Bash, Notepad++ ฯลฯ) + หน้าต่าง **Properties (`Alt+Enter`)** และ **Show more options (`Shift+คลิกขวา`)** ของ Windows จริง
+- **🖼️ ภาพคมชัดระดับ HiDPI & Thumbnail เบาเครื่อง (ใหม่ใน v0.2.0!):**
+  - ไอคอนจริง Windows ระดับ **256×256 (`SHIL_JUMBO`)** คมกริบไม่แตก
+  - **Thumbnail รูปภาพ / วิดีโอ / PDF / PSD / RAW** ผ่าน Windows Shell Cache (`IShellItemImageFactory`) พร้อมคุมโหลดสูงสุด 4 เธรดและจำกัด RAM Cache 24 MB ให้เครื่องเบาและลื่นตลอดเวลา
+  - พรีวิวรูปภาพคมชัด + กด **`Spacebar`** เปิดภาพใหญ่เต็มจอ (Quick Lightbox) และคลิกเล่นพรีวิววิดีโอได้ทันทีในแถบขวา
 - **🎨 เหมือน Windows Explorer + WinRAR ในธีมมืดคลีนๆ (`#121212` / `#18181B`):**
   - แสดง **ไอคอนจริงของ Windows** ทุกไฟล์ โฟลเดอร์ ชอร์ตคัต (`.lnk`/`.exe`) และไดรฟ์
   - มี **Tab Bar** แบบ Windows 11 (`Ctrl+T`, `Ctrl+W`, คลิกเมาส์กลางเปิดแท็บใหม่) และหน้า **This PC**
@@ -44,7 +52,10 @@
 
 | คีย์ลัด | คำสั่ง |
 |---|---|
-| `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | คัดลอก / ตัด / วาง |
+| `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | คัดลอก / ตัด / วาง (เชื่อม System Clipboard ข้ามแอปอื่นได้) |
+| `Alt+Enter` | เปิดหน้าต่าง Properties ของ Windows |
+| `Spacebar` | เปิด / ปิดพรีวิวรูปภาพใหญ่เต็มจอ (Quick Lightbox) |
+| `Shift+คลิกขวา` | เปิดเมนูคลิกขวาแบบเต็มของ Windows Shell ทันที |
 | `F2` | เปลี่ยนชื่อไฟล์ (เลือกเฉพาะชื่อไม่คลุมนามสกุล) |
 | `Delete` | ลบลง Recycle Bin |
 | `Ctrl+Shift+N` | สร้างโฟลเดอร์ใหม่ |
