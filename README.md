@@ -5,7 +5,7 @@
 
   ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0EA5E9?style=for-the-badge&logo=windows&logoColor=white)
   ![Engine](https://img.shields.io/badge/Engine-Rust%20%2B%20Tauri%20v2-F59E0B?style=for-the-badge&logo=rust&logoColor=white)
-  ![Release](https://img.shields.io/badge/Release-v0.2.2-10B981?style=for-the-badge)
+  ![Release](https://img.shields.io/badge/Release-v0.3.0-10B981?style=for-the-badge)
   ![Privacy](https://img.shields.io/badge/100%25-Offline%20%26%20Local-334155?style=for-the-badge)
 
   <br />
@@ -16,7 +16,7 @@
   <br />
 
   <a href="https://github.com/AphiwatPond/SwiftExplorer/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20RELEASE-v0.2.2%20(Windows%2064--bit)-0EA5E9?style=for-the-badge" alt="Download SwiftExplorer" height="36" />
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20RELEASE-v0.3.0%20(Windows%2064--bit)-0EA5E9?style=for-the-badge" alt="Download SwiftExplorer" height="36" />
   </a>
 </div>
 
@@ -30,7 +30,7 @@
 
 ไปที่หน้า **[Releases ล่าสุด (Latest Release)](https://github.com/AphiwatPond/SwiftExplorer/releases/latest)** และเลือกโหลดได้ 2 แบบ:
 
-1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.2.2_x64-setup.exe`
+1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.3.0_x64-setup.exe`
    - ติดตั้งอัตโนมัติ สร้างทางลัด Start Menu / Desktop พร้อมไอคอนใหม่คมชัด และติดตั้ง WebView2 ให้อัตโนมัติสำหรับเครื่อง Windows 10 ที่ยังไม่มี
 2. **แบบพกพา (Portable):** `SwiftExplorer-Portable-x64.exe`
    - ไม่ต้องติดตั้ง ดับเบิลคลิกเปิดใช้งานได้ทันที (ขนาดประมาณ 5 MB)
@@ -47,6 +47,15 @@
   - คัดลอกและย้ายไฟล์ข้ามไดรฟ์แบบ Multi-Threaded พร้อมแถบความคืบหน้า (`%`, `MB/s`, เวลาที่เหลือ, ปุ่ม Cancel)
   - ย้ายไฟล์ในไดรฟ์เดียวกันระดับ **< 1 ms** (O(1) NTFS Atomic Rename)
   - ค้นหาไฟล์แบบ **Instant Filter** (0ms) และ **Multi-Core Deep Search** ค้นหาโฟลเดอร์ย่อยครบทุก Core CPU
+- **🖱️ Drag & Drop เต็มรูปแบบ (ใหม่ใน v0.3.0!):**
+  - ลากวางไฟล์ข้ามโฟลเดอร์, ข้ามฝั่ง Dual-Pane, และโยนลง Quick Access / Drive บนแถบซ้ายได้ทันที (กด `Ctrl` ค้างเพื่อ Copy)
+  - ลากไฟล์จากภายนอก (Desktop / Explorer / Chrome) เข้ามาวางในโปรแกรม หรือ **ลากไฟล์ออกจาก SwiftExplorer ไปโยนใส่ LINE, Discord, Chrome, Photoshop, CapCut** ได้ทันทีผ่าน Windows OLE `SHDoDragDrop`
+- **📊 Multi-Core Folder Size Analyzer (ใหม่ใน v0.3.0!):**
+  - สแกนขนาดทุกโฟลเดอร์ย่อยด้วย Rust Multi-Core (สแกนไฟล์นับหมื่นในเสี้ยววินาที) พร้อมกราฟแท่งเปอร์เซ็นต์ เจาะดูโฟลเดอร์ย่อย และลบลง Recycle Bin ได้ทันที
+- **🔄 Auto-Updater + Personalization + Undo (`Ctrl+Z`) (ใหม่ใน v0.3.0!):**
+  - เช็กเวอร์ชันใหม่จาก GitHub อัตโนมัติพร้อมปุ่มกดดาวน์โหลดและติดตั้งในคลิกเดียว
+  - กด **`Ctrl+Z`** ย้อนกลับ Rename / Move / Copy / New Folder + ปุ่มกรองค้นหาเร็ว (`Images`, `Videos`, `Documents`, `Archives`, `Code`, `> 50 MB`)
+  - ปักหมุดโฟลเดอร์ที่ใช้บ่อย (**Pin to Quick Access**), ลากปรับความกว้างคอลัมน์ใน List View, และหน้า **Settings** ปรับขนาด Thumbnail (`Compact` / `Normal` / `Large`) และจำโฟลเดอร์ล่าสุด
 - **🔌 เชื่อมต่อกับ Windows & แอปภายนอกอัตโนมัติ:**
   - **System Clipboard (`CF_HDROP`)**: กด `Ctrl+C` / `Ctrl+X` / `Ctrl+V` ก๊อปและวางไฟล์ข้ามไปมาระหว่าง SwiftExplorer กับ LINE, Discord, Chrome, Photoshop, หน้าจอ Desktop และ Windows Explorer ได้ทันที
   - **Real-Time Auto-Refresh**: โหลดหรือแก้ไขไฟล์จากแอปอื่น หน้าต่างอัปเดตให้เองอัตโนมัติทันที (ใช้ `ReadDirectoryChangesW` กิน CPU 0% ตอนว่าง)
@@ -71,6 +80,7 @@
 | คีย์ลัด | คำสั่ง |
 |---|---|
 | `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | คัดลอก / ตัด / วาง (เชื่อม System Clipboard ข้ามแอปอื่นได้) |
+| `Ctrl+Z` | ย้อนกลับคำสั่งล่าสุด (Undo Rename / Move / Copy / New Folder) |
 | `Alt+Enter` | เปิดหน้าต่าง Properties ของ Windows |
 | `Spacebar` | เปิด / ปิดพรีวิวรูปภาพใหญ่เต็มจอ (Quick Lightbox) |
 | `Shift+คลิกขวา` | เปิดเมนูคลิกขวาแบบเต็มของ Windows Shell ทันที |
