@@ -5,7 +5,7 @@
 
   ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0EA5E9?style=for-the-badge&logo=windows&logoColor=white)
   ![Engine](https://img.shields.io/badge/Engine-Rust%20%2B%20Tauri%20v2-F59E0B?style=for-the-badge&logo=rust&logoColor=white)
-  ![Release](https://img.shields.io/badge/Release-v0.5.0%20Extreme%20Speed-10B981?style=for-the-badge)
+  ![Release](https://img.shields.io/badge/Release-v0.5.1%20Extreme%20Speed-10B981?style=for-the-badge)
   ![Privacy](https://img.shields.io/badge/100%25-Offline%20%26%20Local-334155?style=for-the-badge)
 
   <br />
@@ -16,7 +16,7 @@
   <br />
 
   <a href="https://github.com/AphiwatPond/SwiftExplorer/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20RELEASE-v0.5.0%20(Windows%2064--bit)-0EA5E9?style=for-the-badge" alt="Download SwiftExplorer" height="36" />
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20RELEASE-v0.5.1%20(Windows%2064--bit)-0EA5E9?style=for-the-badge" alt="Download SwiftExplorer" height="36" />
   </a>
 </div>
 
@@ -30,7 +30,7 @@
 
 ไปที่หน้า **[Releases ล่าสุด (Latest Release)](https://github.com/AphiwatPond/SwiftExplorer/releases/latest)** และเลือกโหลดได้ 2 แบบ:
 
-1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.5.0_x64-setup.exe`
+1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.5.1_x64-setup.exe`
    - ติดตั้งอัตโนมัติ สร้างทางลัด Start Menu / Desktop พร้อมไอคอนใหม่คมชัด และติดตั้ง WebView2 ให้อัตโนมัติสำหรับเครื่อง Windows 10 ที่ยังไม่มี
 2. **แบบพกพา (Portable):** `SwiftExplorer-Portable-x64.exe`
    - ไม่ต้องติดตั้ง ดับเบิลคลิกเปิดใช้งานได้ทันที (ขนาดประมาณ 5 MB)
@@ -41,7 +41,10 @@
 
 ## ✨ จุดเด่นหลัก
 
-- **🚀 Extreme Speed Architecture (ใหม่ใน v0.5.0!):**
+- **🔄 อัปเดตอัตโนมัติแบบ 1-Click ไร้หน้าต่าง Uninstall (ใหม่ใน v0.5.1!):**
+  - แถบดาวน์โหลดธีมปกโปรแกรม (**Gunmetal + Gold + Electric Cyan** พร้อมโลโก้สายฟ้าเรืองแสงตรงกลาง) แสดงความเร็ว `MB/s` และ `%` แบบเรียลไทม์
+  - โหลดเสร็จขึ้นแจ้งเตือนถามทันทีว่าจะ **รีสตาร์ทเลย** หรือ **ไว้ทีหลัง** พร้อมนับถอยหลังอัตโนมัติ **15 วินาที** — กดรีสตาร์ทแล้วอัปเดตทับเงียบๆ (`/S /UPDATE /R`) เปิดเวอร์ชันใหม่เองทันทีโดยข้อมูลและการตั้งค่าอยู่ครบ!
+- **🚀 Extreme Speed Architecture (v0.5.0):**
   - **Rust Parallel Startup Bundle + L2 Disk Icon Cache:** Rust พรีโหลดข้อมูลเปิดแอปทั้งหมดขนานกันตั้งแต่วินาทีที่เปิด `.exe` แล้วส่งรวบใน 1 IPC พร้อมแคชไอคอนลงดิสก์ เปิดโปรแกรมรอบถัดไปเด้งครบแทบทันที 0 ms
   - **Instant Wake System Tray (~30 ms):** ตัวเลือกใน Settings ซ่อนโปรแกรมไว้ใน System Tray เบาๆ กดเรียกกลับมาใช้งานได้ทันทีเหมือนสลับหน้าต่าง
   - **Instant Drive-Wide File Indexer (< 10 ms สไตล์ Everything):** สร้างดัชนีไฟล์ทุกไดรฟ์ในพื้นหลังแบบประหยัด RAM พิมพ์ค้นหาหลายคำ (เช่น `report 2026`) จากหน้า `This PC` หรือโฟลเดอร์ใดก็ได้ โผล่ผลลัพธ์ทันทีในเสี้ยววินาที
