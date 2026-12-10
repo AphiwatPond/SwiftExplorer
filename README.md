@@ -5,7 +5,7 @@
 
   ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0EA5E9?style=for-the-badge&logo=windows&logoColor=white)
   ![Engine](https://img.shields.io/badge/Engine-Rust%20%2B%20Tauri%20v2-F59E0B?style=for-the-badge&logo=rust&logoColor=white)
-  ![Release](https://img.shields.io/badge/Release-v0.4.0-10B981?style=for-the-badge)
+  ![Release](https://img.shields.io/badge/Release-v0.5.0%20Extreme%20Speed-10B981?style=for-the-badge)
   ![Privacy](https://img.shields.io/badge/100%25-Offline%20%26%20Local-334155?style=for-the-badge)
 
   <br />
@@ -16,7 +16,7 @@
   <br />
 
   <a href="https://github.com/AphiwatPond/SwiftExplorer/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20RELEASE-v0.4.0%20(Windows%2064--bit)-0EA5E9?style=for-the-badge" alt="Download SwiftExplorer" height="36" />
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20RELEASE-v0.5.0%20(Windows%2064--bit)-0EA5E9?style=for-the-badge" alt="Download SwiftExplorer" height="36" />
   </a>
 </div>
 
@@ -30,7 +30,7 @@
 
 ไปที่หน้า **[Releases ล่าสุด (Latest Release)](https://github.com/AphiwatPond/SwiftExplorer/releases/latest)** และเลือกโหลดได้ 2 แบบ:
 
-1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.4.0_x64-setup.exe`
+1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.5.0_x64-setup.exe`
    - ติดตั้งอัตโนมัติ สร้างทางลัด Start Menu / Desktop พร้อมไอคอนใหม่คมชัด และติดตั้ง WebView2 ให้อัตโนมัติสำหรับเครื่อง Windows 10 ที่ยังไม่มี
 2. **แบบพกพา (Portable):** `SwiftExplorer-Portable-x64.exe`
    - ไม่ต้องติดตั้ง ดับเบิลคลิกเปิดใช้งานได้ทันที (ขนาดประมาณ 5 MB)
@@ -41,13 +41,18 @@
 
 ## ✨ จุดเด่นหลัก
 
-- **⚡ ความเร็วระดับสูงสุด (Rust Multi-Core + Win32 Kernel API):**
+- **🚀 Extreme Speed Architecture (ใหม่ใน v0.5.0!):**
+  - **Rust Parallel Startup Bundle + L2 Disk Icon Cache:** Rust พรีโหลดข้อมูลเปิดแอปทั้งหมดขนานกันตั้งแต่วินาทีที่เปิด `.exe` แล้วส่งรวบใน 1 IPC พร้อมแคชไอคอนลงดิสก์ เปิดโปรแกรมรอบถัดไปเด้งครบแทบทันที 0 ms
+  - **Instant Wake System Tray (~30 ms):** ตัวเลือกใน Settings ซ่อนโปรแกรมไว้ใน System Tray เบาๆ กดเรียกกลับมาใช้งานได้ทันทีเหมือนสลับหน้าต่าง
+  - **Instant Drive-Wide File Indexer (< 10 ms สไตล์ Everything):** สร้างดัชนีไฟล์ทุกไดรฟ์ในพื้นหลังแบบประหยัด RAM พิมพ์ค้นหาหลายคำ (เช่น `report 2026`) จากหน้า `This PC` หรือโฟลเดอร์ใดก็ได้ โผล่ผลลัพธ์ทันทีในเสี้ยววินาที
+  - **Compact Binary IPC (`SWF1`):** ส่งรายการไฟล์ข้าม Rust → UI แบบ Binary แทน JSON ลดขนาดข้อมูลลง ~75% และตัด `JSON.parse` ให้โฟลเดอร์ที่มีไฟล์ 20,000–100,000 ไฟล์เปิดและเลื่อนลื่นปรี๊ด
+  - **Win32 Kernel `CopyFile2` (`COPY_FILE_NO_BUFFERING`):** ก๊อปไฟล์ใหญ่ระดับ **10–100 GB** เต็มสปีด NVMe/SSD โดยไม่กิน Windows RAM Cache ทำให้เล่นเกมหรือดูวิดีโอไปพร้อมกันได้ไม่กระตุก
+- **⚡ โหลดโฟลเดอร์ & ย้ายไฟล์ระดับเสี้ยววินาที (Win32 Kernel API):**
   - โหลดโฟลเดอร์ผ่าน Win32 `FindFirstFileExW (LARGE_FETCH)` + 0ms RAM Cache + Hover Prefetch (เฉลี่ย **< 1 ms**)
   - Virtual Scrolling ลื่นไหลทั้งโหมด **List** และ **Grid**
   - คัดลอกและย้ายไฟล์ข้ามไดรฟ์แบบ Multi-Threaded พร้อมแถบความคืบหน้า (`%`, `MB/s`, เวลาที่เหลือ, ปุ่ม Cancel)
   - ย้ายไฟล์ในไดรฟ์เดียวกันระดับ **< 1 ms** (O(1) NTFS Atomic Rename)
-  - ค้นหาไฟล์แบบ **Instant Filter** (0ms) และ **Multi-Core Deep Search** ค้นหาโฟลเดอร์ย่อยครบทุก Core CPU
-- **🎯 ฟีเจอร์ครบเหมือน Windows Explorer 100% (ใหม่ใน v0.4.0!):**
+- **🎯 ฟีเจอร์ครบเหมือน Windows Explorer 100%:**
   - **คลุมดำเลือกหลายไฟล์ (Marquee Selection):** ลากเมาส์คลุมเลือกหลายไฟล์พร้อมกันได้ทั้ง List และ Grid พร้อมเลื่อนจออัตโนมัติเมื่อลากชนขอบ รองรับ Virtual Scrolling ไฟล์เป็นหมื่น + `Ctrl`/`Shift`/`Esc`
   - **กระพริบยืนยันตอน Refresh + ดับเบิ้ลคลิกชัวร์ 100%:** กด `F5`/ปุ่ม Refresh แล้วกระพริบให้เห็นชัดว่ารีจริง และดับเบิ้ลคลิกเปิดไฟล์/โฟลเดอร์ได้ทุกจุดรวมถึงในหน้า Storage & Apps Analyzer
   - **ปุ่มข้างเมาส์ + คีย์บอร์ดเต็มรูปแบบ:** ปุ่มเมาส์ Back/Forward, ลูกศร 2 มิติ (`Shift+Arrow` เลือกช่วง), Type-ahead พิมพ์ชื่อไฟล์กระโดดหาทันที, `Ctrl+Shift+C` ก๊อปพาธ
