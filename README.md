@@ -5,7 +5,7 @@
 
   ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0EA5E9?style=for-the-badge&logo=windows&logoColor=white)
   ![Engine](https://img.shields.io/badge/Engine-Rust%20%2B%20Tauri%20v2-F59E0B?style=for-the-badge&logo=rust&logoColor=white)
-  ![Release](https://img.shields.io/badge/Release-v0.3.1-10B981?style=for-the-badge)
+  ![Release](https://img.shields.io/badge/Release-v0.4.0-10B981?style=for-the-badge)
   ![Privacy](https://img.shields.io/badge/100%25-Offline%20%26%20Local-334155?style=for-the-badge)
 
   <br />
@@ -16,7 +16,7 @@
   <br />
 
   <a href="https://github.com/AphiwatPond/SwiftExplorer/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20RELEASE-v0.3.1%20(Windows%2064--bit)-0EA5E9?style=for-the-badge" alt="Download SwiftExplorer" height="36" />
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20RELEASE-v0.4.0%20(Windows%2064--bit)-0EA5E9?style=for-the-badge" alt="Download SwiftExplorer" height="36" />
   </a>
 </div>
 
@@ -30,7 +30,7 @@
 
 ไปที่หน้า **[Releases ล่าสุด (Latest Release)](https://github.com/AphiwatPond/SwiftExplorer/releases/latest)** และเลือกโหลดได้ 2 แบบ:
 
-1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.3.1_x64-setup.exe`
+1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.4.0_x64-setup.exe`
    - ติดตั้งอัตโนมัติ สร้างทางลัด Start Menu / Desktop พร้อมไอคอนใหม่คมชัด และติดตั้ง WebView2 ให้อัตโนมัติสำหรับเครื่อง Windows 10 ที่ยังไม่มี
 2. **แบบพกพา (Portable):** `SwiftExplorer-Portable-x64.exe`
    - ไม่ต้องติดตั้ง ดับเบิลคลิกเปิดใช้งานได้ทันที (ขนาดประมาณ 5 MB)
@@ -47,7 +47,14 @@
   - คัดลอกและย้ายไฟล์ข้ามไดรฟ์แบบ Multi-Threaded พร้อมแถบความคืบหน้า (`%`, `MB/s`, เวลาที่เหลือ, ปุ่ม Cancel)
   - ย้ายไฟล์ในไดรฟ์เดียวกันระดับ **< 1 ms** (O(1) NTFS Atomic Rename)
   - ค้นหาไฟล์แบบ **Instant Filter** (0ms) และ **Multi-Core Deep Search** ค้นหาโฟลเดอร์ย่อยครบทุก Core CPU
-- **🖱️ Drag & Drop เต็มรูปแบบ (ใหม่ใน v0.3.0!):**
+- **🎯 ฟีเจอร์ครบเหมือน Windows Explorer 100% (ใหม่ใน v0.4.0!):**
+  - **คลุมดำเลือกหลายไฟล์ (Marquee Selection):** ลากเมาส์คลุมเลือกหลายไฟล์พร้อมกันได้ทั้ง List และ Grid พร้อมเลื่อนจออัตโนมัติเมื่อลากชนขอบ รองรับ Virtual Scrolling ไฟล์เป็นหมื่น + `Ctrl`/`Shift`/`Esc`
+  - **กระพริบยืนยันตอน Refresh + ดับเบิ้ลคลิกชัวร์ 100%:** กด `F5`/ปุ่ม Refresh แล้วกระพริบให้เห็นชัดว่ารีจริง และดับเบิ้ลคลิกเปิดไฟล์/โฟลเดอร์ได้ทุกจุดรวมถึงในหน้า Storage & Apps Analyzer
+  - **ปุ่มข้างเมาส์ + คีย์บอร์ดเต็มรูปแบบ:** ปุ่มเมาส์ Back/Forward, ลูกศร 2 มิติ (`Shift+Arrow` เลือกช่วง), Type-ahead พิมพ์ชื่อไฟล์กระโดดหาทันที, `Ctrl+Shift+C` ก๊อปพาธ
+  - **Address Bar พิมพ์พาธตรงๆ + Autocomplete:** รองรับ `%appdata%`, `%temp%`, `%userprofile%`, `~`, `Recycle Bin` พร้อมแนะนำโฟลเดอร์อัตโนมัติ
+  - **หน้าต่างจัดการไฟล์ชื่อซ้ำ (Conflict Dialog):** ถาม **Replace / Skip / Keep both** พร้อมเทียบขนาด-วันที่และติ๊ก *"ใช้กับทุกไฟล์ที่เหลือ"* (Replace บน Move ส่งไฟล์เก่าลง Recycle Bin อย่างปลอดภัย ไม่ลบถาวร)
+  - **เมนู "New" สร้างไฟล์หลายชนิด + ถังขยะ (Recycle Bin) ใน Sidebar + Quick Preview (`Spacebar`):** สร้าง Folder / `.txt` / `.md` / `.json` / `.bat` / `.ps1`, เปิด/กู้คืน/ล้าง Recycle Bin ได้ในแอป, กด `Spacebar` พรีวิวรูป/วิดีโอ/เสียง/PDF/โค้ดได้เต็มตา และ **Session Restore** จำขนาดหน้าต่าง/Dual-Pane/โฟลเดอร์ล่าสุดอัตโนมัติ
+- **🖱️ Drag & Drop เต็มรูปแบบ:**
   - ลากวางไฟล์ข้ามโฟลเดอร์, ข้ามฝั่ง Dual-Pane, และโยนลง Quick Access / Drive บนแถบซ้ายได้ทันที (กด `Ctrl` ค้างเพื่อ Copy)
   - ลากไฟล์จากภายนอก (Desktop / Explorer / Chrome) เข้ามาวางในโปรแกรม หรือ **ลากไฟล์ออกจาก SwiftExplorer ไปโยนใส่ LINE, Discord, Chrome, Photoshop, CapCut** ได้ทันทีผ่าน Windows OLE `SHDoDragDrop`
 - **📊 Storage & Installed Apps Analyzer (อัปเกรดใน v0.3.1!):**
@@ -83,7 +90,9 @@
 | `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | คัดลอก / ตัด / วาง (เชื่อม System Clipboard ข้ามแอปอื่นได้) |
 | `Ctrl+Z` | ย้อนกลับคำสั่งล่าสุด (Undo Rename / Move / Copy / New Folder) |
 | `Alt+Enter` | เปิดหน้าต่าง Properties ของ Windows |
-| `Spacebar` | เปิด / ปิดพรีวิวรูปภาพใหญ่เต็มจอ (Quick Lightbox) |
+| `Spacebar` | เปิด / ปิด Quick Preview เต็มจอ (รูป / วิดีโอ / เสียง / PDF / โค้ด / Text + ลูกศรซ้าย-ขวาเลื่อนไฟล์) |
+| `Ctrl+Shift+C` | คัดลอก Path ของไฟล์หรือโฟลเดอร์ที่เลือก |
+| `ปุ่มข้างเมาส์ (Back / Forward)` | ย้อนกลับ / ไปหน้าโฟลเดอร์ทันที |
 | `Shift+คลิกขวา` | เปิดเมนูคลิกขวาแบบเต็มของ Windows Shell ทันที |
 | `F2` | เปลี่ยนชื่อไฟล์ (เลือกเฉพาะชื่อไม่คลุมนามสกุล) |
 | `Delete` | ลบลง Recycle Bin |
