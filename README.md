@@ -5,7 +5,7 @@
 
   ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0EA5E9?style=for-the-badge&logo=windows&logoColor=white)
   ![Engine](https://img.shields.io/badge/Engine-Rust%20%2B%20Tauri%20v2-F59E0B?style=for-the-badge&logo=rust&logoColor=white)
-  ![Release](https://img.shields.io/badge/Release-v0.5.3%20Extreme%20Speed-10B981?style=for-the-badge)
+  ![Release](https://img.shields.io/badge/Release-v0.5.4%20Extreme%20Speed-10B981?style=for-the-badge)
   ![Privacy](https://img.shields.io/badge/100%25-Offline%20%26%20Local-334155?style=for-the-badge)
 
   <br />
@@ -16,7 +16,7 @@
   <br />
 
   <a href="https://github.com/AphiwatPond/SwiftExplorer/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20RELEASE-v0.5.3%20(Windows%2064--bit)-0EA5E9?style=for-the-badge" alt="Download SwiftExplorer" height="36" />
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20RELEASE-v0.5.4%20(Windows%2064--bit)-0EA5E9?style=for-the-badge" alt="Download SwiftExplorer" height="36" />
   </a>
 </div>
 
@@ -30,7 +30,7 @@
 
 ไปที่หน้า **[Releases ล่าสุด (Latest Release)](https://github.com/AphiwatPond/SwiftExplorer/releases/latest)** และเลือกโหลดได้ 2 แบบ:
 
-1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.5.3_x64-setup.exe`
+1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.5.4_x64-setup.exe`
    - ติดตั้งอัตโนมัติ สร้างทางลัด Start Menu / Desktop พร้อมไอคอนใหม่คมชัด และติดตั้ง WebView2 ให้อัตโนมัติสำหรับเครื่อง Windows 10 ที่ยังไม่มี
 2. **แบบพกพา (Portable):** `SwiftExplorer-Portable-x64.exe`
    - ไม่ต้องติดตั้ง ดับเบิลคลิกเปิดใช้งานได้ทันที (ขนาดประมาณ 5 MB)
@@ -68,8 +68,8 @@
 - **📊 Storage & Installed Apps Analyzer (อัปเกรดใน v0.3.1!):**
   - แสดง **โปรแกรมที่ติดตั้งทั้งหมดไว้ด้านบนสุด** พร้อมไอคอนจริงและขนาดพื้นที่จริง (คำนวณหลายคอร์ให้โปรแกรมที่ไม่ระบุขนาด) + ปุ่มเปิดโฟลเดอร์ติดตั้งและ Manage/Uninstall
   - ด้านล่างสแกนขนาดทุกโฟลเดอร์และไฟล์ทั้งหมดด้วย Rust Multi-Core พร้อมแท็บ **Top Largest Files** และปุ่มสลับสแกนทั้งไดรฟ์ (`C:\`, `D:\`) ในคลิกเดียว
-- **🔄 ปุ่ม Check Updates มุมขวาบน + ฟอนต์มาตรฐาน Windows & ไอคอนคมชัด (ใหม่ใน v0.3.1!):**
-  - ปุ่มแสดงเวอร์ชันและ **`Check Updates`** ชัดเจนที่มุมขวาบนตลอดเวลา พร้อมแจ้งเตือนและดาวน์โหลดติดตั้งอัปเดตในคลิกเดียว
+- **🔄 แถบหัวหน้าต่างคลีนสุดๆ + ฟอนต์มาตรฐาน Windows & ไอคอนคมชัด (อัปเดตใน v0.5.4!):**
+  - แถบบนมุมขวาซ่อนปุ่มอัปเดตเมื่อเป็นเวอร์ชันล่าสุด ให้หน้าต่างโล่งคลีน และจะแสดงปุ่ม **`Update`** เฉพาะตอนที่มีเวอร์ชันใหม่พร้อมอัปเดตจริง (เช็กอัปเดตเองได้ตลอดเวลาใน Settings)
   - ฟอนต์ระบบมาตรฐาน Windows 11/10 แยกตามจุดใช้งาน (`Segoe UI Variable Display / Text / Small` + `Leelawadee UI` + `Cascadia Mono`) และไอคอนระบบคมชัดระดับ HiDPI (48px / 256px) พร้อมกรองเมนู BitLocker ที่ไม่ใช้งานออกอัตโนมัติ
   - กด **`Ctrl+Z`** ย้อนกลับ Rename / Move / Copy / New Folder + ปุ่มกรองค้นหาเร็ว (`Images`, `Videos`, `Documents`, `Archives`, `Code`, `> 50 MB`) + ปักหมุด Quick Access + ลากปรับความกว้างคอลัมน์ใน List View + หน้า Settings
 - **🔌 เชื่อมต่อกับ Windows & แอปภายนอกอัตโนมัติ:**
