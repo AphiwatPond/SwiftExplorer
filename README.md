@@ -5,7 +5,7 @@
 
   ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0EA5E9?style=for-the-badge&logo=windows&logoColor=white)
   ![Engine](https://img.shields.io/badge/Engine-Rust%20%2B%20Tauri%20v2-F59E0B?style=for-the-badge&logo=rust&logoColor=white)
-  ![Release](https://img.shields.io/badge/Release-v0.5.2%20Extreme%20Speed-10B981?style=for-the-badge)
+  ![Release](https://img.shields.io/badge/Release-v0.5.3%20Extreme%20Speed-10B981?style=for-the-badge)
   ![Privacy](https://img.shields.io/badge/100%25-Offline%20%26%20Local-334155?style=for-the-badge)
 
   <br />
@@ -16,7 +16,7 @@
   <br />
 
   <a href="https://github.com/AphiwatPond/SwiftExplorer/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20RELEASE-v0.5.2%20(Windows%2064--bit)-0EA5E9?style=for-the-badge" alt="Download SwiftExplorer" height="36" />
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20RELEASE-v0.5.3%20(Windows%2064--bit)-0EA5E9?style=for-the-badge" alt="Download SwiftExplorer" height="36" />
   </a>
 </div>
 
@@ -30,7 +30,7 @@
 
 ไปที่หน้า **[Releases ล่าสุด (Latest Release)](https://github.com/AphiwatPond/SwiftExplorer/releases/latest)** และเลือกโหลดได้ 2 แบบ:
 
-1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.5.2_x64-setup.exe`
+1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.5.3_x64-setup.exe`
    - ติดตั้งอัตโนมัติ สร้างทางลัด Start Menu / Desktop พร้อมไอคอนใหม่คมชัด และติดตั้ง WebView2 ให้อัตโนมัติสำหรับเครื่อง Windows 10 ที่ยังไม่มี
 2. **แบบพกพา (Portable):** `SwiftExplorer-Portable-x64.exe`
    - ไม่ต้องติดตั้ง ดับเบิลคลิกเปิดใช้งานได้ทันที (ขนาดประมาณ 5 MB)
