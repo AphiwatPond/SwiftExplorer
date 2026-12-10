@@ -1,6 +1,26 @@
-# ⚡ SwiftExplorer — Ultra-Fast File Explorer for Windows 10 & 11
+<div align="center">
+  <img src="assets/cover-banner.jpg" alt="SwiftExplorer — Ultra-Fast File Explorer for Windows 10 & 11" width="100%" />
 
-**SwiftExplorer** คือโปรแกรมจัดการไฟล์สำหรับ **Windows 10 และ Windows 11** ที่ออกแบบให้หน้าตาและการใช้งานคุ้นเคยเหมือน Windows Explorer + WinRAR แต่สร้างด้วย **Rust + Tauri v2** เพื่อให้ทุกอย่างทำงานเร็วสุดขีด ไม่ค้างแม้เปิดโฟลเดอร์ที่มีไฟล์หลายหมื่นไฟล์
+  <br /><br />
+
+  ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0EA5E9?style=for-the-badge&logo=windows&logoColor=white)
+  ![Engine](https://img.shields.io/badge/Engine-Rust%20%2B%20Tauri%20v2-F59E0B?style=for-the-badge&logo=rust&logoColor=white)
+  ![Release](https://img.shields.io/badge/Release-v0.2.2-10B981?style=for-the-badge)
+  ![Privacy](https://img.shields.io/badge/100%25-Offline%20%26%20Local-334155?style=for-the-badge)
+
+  <br />
+
+  ### ⚡ โปรแกรมจัดการไฟล์ความเร็วสูงสำหรับ Windows 10 & 11
+  หน้าตาและการใช้งานคุ้นเคยเหมือน Windows Explorer + WinRAR แต่ขับเคลื่อนด้วย **Rust Multi-Core + Win32 Kernel API** เพื่อความเร็วระดับเสี้ยววินาทีและไม่ค้างแม้ไฟล์นับหมื่น
+
+  <br />
+
+  <a href="https://github.com/pangpond062331-ai/SwiftExplorer/releases/latest">
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20RELEASE-v0.2.2%20(Windows%2064--bit)-0EA5E9?style=for-the-badge" alt="Download SwiftExplorer" height="36" />
+  </a>
+</div>
+
+<br />
 
 > 🔒 **หมายเหตุ:** Repository นี้สำหรับดาวน์โหลดตัวติดตั้งและโปรแกรมใช้งานจริงเท่านั้น (Binary Release Only) — ซอร์สโค้ดถูกเก็บเป็นส่วนตัวโดยผู้พัฒนา
 
@@ -10,8 +30,8 @@
 
 ไปที่หน้า **[Releases ล่าสุด (Latest Release)](https://github.com/pangpond062331-ai/SwiftExplorer/releases/latest)** และเลือกโหลดได้ 2 แบบ:
 
-1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.2.1_x64-setup.exe`
-   - ติดตั้งอัตโนมัติ สร้างทางลัด Start Menu / Desktop และติดตั้ง WebView2 ให้อัตโนมัติสำหรับเครื่อง Windows 10 ที่ยังไม่มี
+1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.2.2_x64-setup.exe`
+   - ติดตั้งอัตโนมัติ สร้างทางลัด Start Menu / Desktop พร้อมไอคอนใหม่คมชัด และติดตั้ง WebView2 ให้อัตโนมัติสำหรับเครื่อง Windows 10 ที่ยังไม่มี
 2. **แบบพกพา (Portable):** `SwiftExplorer-Portable-x64.exe`
    - ไม่ต้องติดตั้ง ดับเบิลคลิกเปิดใช้งานได้ทันที (ขนาดประมาณ 5 MB)
 
@@ -22,27 +42,25 @@
 ## ✨ จุดเด่นหลัก
 
 - **⚡ ความเร็วระดับสูงสุด (Rust Multi-Core + Win32 Kernel API):**
-  - โหลดโฟลเดอร์ผ่าน Win32 `FindFirstFileExW (LARGE_FETCH)` + 0ms RAM Cache + Hover Prefetch
+  - โหลดโฟลเดอร์ผ่าน Win32 `FindFirstFileExW (LARGE_FETCH)` + 0ms RAM Cache + Hover Prefetch (เฉลี่ย **< 1 ms**)
   - Virtual Scrolling ลื่นไหลทั้งโหมด **List** และ **Grid**
   - คัดลอกและย้ายไฟล์ข้ามไดรฟ์แบบ Multi-Threaded พร้อมแถบความคืบหน้า (`%`, `MB/s`, เวลาที่เหลือ, ปุ่ม Cancel)
   - ย้ายไฟล์ในไดรฟ์เดียวกันระดับ **< 1 ms** (O(1) NTFS Atomic Rename)
   - ค้นหาไฟล์แบบ **Instant Filter** (0ms) และ **Multi-Core Deep Search** ค้นหาโฟลเดอร์ย่อยครบทุก Core CPU
-- **🖥️ เชื่อมต่อไฟล์เครื่องของผู้ใช้แต่ละคนอัตโนมัติ 100%:**
-  - ตรวจจับไดรฟ์ทั้งหมด (`C:`, `D:`, USB, Network Drive) และโฟลเดอร์ Quick Access (`Desktop`, `Downloads`, `Documents`, `Pictures`, `Music`, `Videos`, `Home`) ของแต่ละเครื่องโดยอัตโนมัติ
-  - ทำงานแบบ **Offline 100%** ไม่มีส่งข้อมูลไฟล์ออกนอกเครื่อง
-- **🔌 เชื่อมต่อกับ Windows & แอปภายนอกอัตโนมัติ (ใหม่ใน v0.2.0!):**
+- **🔌 เชื่อมต่อกับ Windows & แอปภายนอกอัตโนมัติ:**
   - **System Clipboard (`CF_HDROP`)**: กด `Ctrl+C` / `Ctrl+X` / `Ctrl+V` ก๊อปและวางไฟล์ข้ามไปมาระหว่าง SwiftExplorer กับ LINE, Discord, Chrome, Photoshop, หน้าจอ Desktop และ Windows Explorer ได้ทันที
   - **Real-Time Auto-Refresh**: โหลดหรือแก้ไขไฟล์จากแอปอื่น หน้าต่างอัปเดตให้เองอัตโนมัติทันที (ใช้ `ReadDirectoryChangesW` กิน CPU 0% ตอนว่าง)
-  - **Auto External App Menu**: ดึงเมนู **Open with ▸** และเมนูแอปที่ติดตั้งในเครื่องจาก Windows Registry อัตโนมัติพร้อมไอคอนจริง (เช่น Word, VS Code, Git Bash, Notepad++ ฯลฯ) + หน้าต่าง **Properties (`Alt+Enter`)** และ **Show more options (`Shift+คลิกขวา`)** ของ Windows จริง
-- **🖼️ ภาพคมชัดระดับ HiDPI & Thumbnail เบาเครื่อง (ใหม่ใน v0.2.0!):**
+  - **Auto External App Menu**: ดึงเมนู **Open with ▸** และเมนูแอปที่ติดตั้งในเครื่องจาก Windows Registry อัตโนมัติพร้อมไอคอนจริง + หน้าต่าง **Properties (`Alt+Enter`)** และ **Show more options (`Shift+คลิกขวา`)** ทั้งบนไฟล์ โฟลเดอร์ ไดรฟ์ และ Quick Access
+- **🖼️ ภาพคมชัดระดับ HiDPI & Thumbnail เบาเครื่อง:**
   - ไอคอนจริง Windows ระดับ **256×256 (`SHIL_JUMBO`)** คมกริบไม่แตก
   - **Thumbnail รูปภาพ / วิดีโอ / PDF / PSD / RAW** ผ่าน Windows Shell Cache (`IShellItemImageFactory`) พร้อมคุมโหลดสูงสุด 4 เธรดและจำกัด RAM Cache 24 MB ให้เครื่องเบาและลื่นตลอดเวลา
   - พรีวิวรูปภาพคมชัด + กด **`Spacebar`** เปิดภาพใหญ่เต็มจอ (Quick Lightbox) และคลิกเล่นพรีวิววิดีโอได้ทันทีในแถบขวา
+- **🖥️ เชื่อมต่อไฟล์เครื่องของผู้ใช้แต่ละคนอัตโนมัติ 100%:**
+  - ตรวจจับไดรฟ์ทั้งหมด (`C:`, `D:`, USB, Network Drive) และโฟลเดอร์ Quick Access ของแต่ละเครื่องโดยอัตโนมัติ
+  - ทำงานแบบ **Offline 100%** ไม่มีส่งข้อมูลไฟล์ออกนอกเครื่อง
 - **🎨 เหมือน Windows Explorer + WinRAR ในธีมมืดคลีนๆ (`#121212` / `#18181B`):**
-  - แสดง **ไอคอนจริงของ Windows** ทุกไฟล์ โฟลเดอร์ ชอร์ตคัต (`.lnk`/`.exe`) และไดรฟ์
   - มี **Tab Bar** แบบ Windows 11 (`Ctrl+T`, `Ctrl+W`, คลิกเมาส์กลางเปิดแท็บใหม่) และหน้า **This PC**
   - แบ่ง 2 หน้าต่าง (**Dual-Pane Split View** — `Ctrl+\`) พร้อมปุ่ม Copy ข้ามฝั่ง
-  - แถบขวา (**Details & Preview** — `Alt+P`) พรีวิวรูปภาพ (คลิกซูมได้) และพรีวิวไฟล์ข้อความ/โค้ด
   - **WinRAR / Archive Tool** ทั้งบนแถบเครื่องมือ (`WinRAR ▾`) และคลิกขวา (`WinRAR ▸`) สำหรับอัดไฟล์ `.rar` / `.zip` / `.7z` / `.tar.gz` และแตกไฟล์ `Extract Here` / `Extract to Folder`
 - **♻️ ปลอดภัยเสมอ:** ปุ่มลบ (`Delete`) ส่งไฟล์ลง **Windows Recycle Bin** เท่านั้น ไม่ลบถาวร และดัก Error โฟลเดอร์ที่ไม่มีสิทธิ์เข้าถึงไม่ให้โปรแกรมเด้งหลุด
 
