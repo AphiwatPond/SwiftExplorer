@@ -15,7 +15,7 @@
 
   <br />
 
-  <a href="https://github.com/pangpond062331-ai/SwiftExplorer/releases/latest">
+  <a href="https://github.com/AphiwatPond/SwiftExplorer/releases/latest">
     <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20RELEASE-v0.2.2%20(Windows%2064--bit)-0EA5E9?style=for-the-badge" alt="Download SwiftExplorer" height="36" />
   </a>
 </div>
@@ -28,7 +28,7 @@
 
 ## 📥 ดาวน์โหลด (Download — Windows 10 / 11 64-bit)
 
-ไปที่หน้า **[Releases ล่าสุด (Latest Release)](https://github.com/pangpond062331-ai/SwiftExplorer/releases/latest)** และเลือกโหลดได้ 2 แบบ:
+ไปที่หน้า **[Releases ล่าสุด (Latest Release)](https://github.com/AphiwatPond/SwiftExplorer/releases/latest)** และเลือกโหลดได้ 2 แบบ:
 
 1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.2.2_x64-setup.exe`
    - ติดตั้งอัตโนมัติ สร้างทางลัด Start Menu / Desktop พร้อมไอคอนใหม่คมชัด และติดตั้ง WebView2 ให้อัตโนมัติสำหรับเครื่อง Windows 10 ที่ยังไม่มี
