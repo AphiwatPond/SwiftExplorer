@@ -5,8 +5,8 @@
 
   ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0EA5E9?style=for-the-badge&logo=windows&logoColor=white)
   ![Engine](https://img.shields.io/badge/Engine-Rust%20%2B%20Tauri%20v2-F59E0B?style=for-the-badge&logo=rust&logoColor=white)
-  ![Release](https://img.shields.io/badge/Release-v0.5.4%20Extreme%20Speed-10B981?style=for-the-badge)
-  ![Privacy](https://img.shields.io/badge/100%25-Offline%20%26%20Local-334155?style=for-the-badge)
+  ![Release](https://img.shields.io/badge/Release-v0.6.0%20AI%20%2B%20Turbo%20Archive-10B981?style=for-the-badge)
+  ![Privacy](https://img.shields.io/badge/Privacy-Local%20First%20%26%20DPAPI%20Vault-334155?style=for-the-badge)
 
   <br />
 
@@ -16,7 +16,7 @@
   <br />
 
   <a href="https://github.com/AphiwatPond/SwiftExplorer/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20RELEASE-v0.5.4%20(Windows%2064--bit)-0EA5E9?style=for-the-badge" alt="Download SwiftExplorer" height="36" />
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20RELEASE-v0.6.0%20(Windows%2064--bit)-0EA5E9?style=for-the-badge" alt="Download SwiftExplorer" height="36" />
   </a>
 </div>
 
@@ -30,10 +30,10 @@
 
 ไปที่หน้า **[Releases ล่าสุด (Latest Release)](https://github.com/AphiwatPond/SwiftExplorer/releases/latest)** และเลือกโหลดได้ 2 แบบ:
 
-1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.5.4_x64-setup.exe`
-   - ติดตั้งอัตโนมัติ สร้างทางลัด Start Menu / Desktop พร้อมไอคอนใหม่คมชัด และติดตั้ง WebView2 ให้อัตโนมัติสำหรับเครื่อง Windows 10 ที่ยังไม่มี
-2. **แบบพกพา (Portable):** `SwiftExplorer-Portable-x64.exe`
-   - ไม่ต้องติดตั้ง ดับเบิลคลิกเปิดใช้งานได้ทันที (ขนาดประมาณ 5 MB)
+1. **ตัวติดตั้ง (แนะนำ):** `SwiftExplorer_0.6.0_x64-setup.exe` (~2.3 MB)
+   - ติดตั้งอัตโนมัติ สร้างทางลัด Start Menu / Desktop พร้อมไอคอนคมชัด และติดตั้ง WebView2 ให้อัตโนมัติสำหรับเครื่อง Windows 10 ที่ยังไม่มี (ไม่ต้องลง C++, Rust หรือ Node.js เพิ่ม)
+2. **แบบพกพา (Portable):** `SwiftExplorer-Portable-x64.exe` (~6.9 MB)
+   - ไม่ต้องติดตั้ง ดับเบิลคลิกเปิดใช้งานได้ทันที ไม่มีไฟล์ขยะตกค้าง
 
 *(หากขึ้นหน้าต่าง Windows SmartScreen เนื่องจากยังไม่ได้ซื้อใบรับรองดิจิทัล ให้กด **More info** → **Run anyway**)*
 
@@ -47,7 +47,27 @@
 
 ---
 
-## ✨ จุดเด่นหลัก
+## 🆕 มีอะไรใหม่ใน v0.6.0
+
+- **⚡ บีบอัดไฟล์เร็วกว่าเดิมสูงสุด 1.91 เท่า + กราฟความเร็วสดสไตล์ Windows 11:**
+  - เครื่องยนต์บีบอัด **Smart Single-Pass** เต็มสปีด SSD/Multi-Core (ทดสอบจริงโฟลเดอร์ **19.9 GB** เสร็จใน **2 นาที 17 วินาที** เทียบกับ Windows 11 + WinRAR ที่ใช้ **4 นาที 21 วินาที**)
+  - แสดงกราฟความเร็ว `MB/s`, `%`, และเวลาที่เหลือ (`ETA`) แบบเรียลไทม์ ทำงานเบื้องหลังได้โดยไม่ต้องรอค้าง (กดย่อ/ขยาย หรือกดยกเลิก `X` ได้ทันที)
+  - รองรับการแตกไฟล์ที่ใส่รหัสผ่าน (Extract Password Modal) และเปิดไฟล์ `.zip` / `.rar` / `.7z` ที่มีชื่อภาษาไทยได้ทันทีโดยไม่ติด Error ของ Windows
+- **🤖 Swift AI Assistant (BYOK — ปลอดภัยระดับระบบ):**
+  - พิมพ์สั่งงานภาษาไทย/อังกฤษให้ช่วยจัดระเบียบไฟล์, ตั้งชื่อใหม่, ค้นหา, หรือสรุปเนื้อหาในโฟลเดอร์ พร้อมแสดงขั้นตอนการทำงานแบบเรียลไทม์
+  - ใส่ API Key ของตัวเอง (Google Gemini — แนะนำรุ่น `gemini-3.5-flash-lite` ตอบไวเสถียร) เก็บเข้ารหัสใน **Windows DPAPI Vault** (`store: false`) พร้อม Path Jail และตัวบล็อกไฟล์ลับ ไม่ส่งเนื้อหาไฟล์โดยไม่ได้รับอนุญาต
+- **🛡️ สแกนไวรัสในตัว (Microsoft Defender):**
+  - คลิกขวาหรือสั่งผ่าน Swift AI ให้สแกนไวรัสไฟล์/โฟลเดอร์ผ่าน Windows Defender ได้ทันทีจากในโปรแกรม
+- **🚀 Zero-Black-Flash & Instant Wake (~15–25 ms):**
+  - เปิดโปรแกรมเรียบเนียนไร้จอดำกระพริบ และปลุกจาก System Tray ขึ้นมาใช้งานทันทีในเสี้ยววินาทีผ่าน Win32 Kernel Named Event
+- **🌐 รองรับภาษาไทย / อังกฤษ อัตโนมัติ (Auto TH / EN):**
+  - ตรวจจับภาษาตามระบบ Windows อัตโนมัติ พร้อมปุ่มสลับภาษา `TH / EN` บนแถบเครื่องมือ
+- **📦 เมนูสร้างไฟล์ (New) & บีบอัด (7-Zip / WinRAR) อัจฉริยะ:**
+  - ตรวจจับโปรแกรมที่ติดตั้งจริงในเครื่องแต่ละคนอัตโนมัติ (เช่น Word, Excel, PowerPoint, WinRAR, 7-Zip) แยกเมนูให้ชัดเจน ไม่ขึ้นเมนูที่เครื่องไม่มี
+
+---
+
+## ✨ จุดเด่นหลักทั้งหมด
 
 - **🔄 อัปเดตอัตโนมัติแบบ 1-Click ไร้หน้าต่าง Uninstall (ใหม่ใน v0.5.1!):**
   - แถบดาวน์โหลดธีมปกโปรแกรม (**Gunmetal + Gold + Electric Cyan** พร้อมโลโก้สายฟ้าเรืองแสงตรงกลาง) แสดงความเร็ว `MB/s` และ `%` แบบเรียลไทม์
